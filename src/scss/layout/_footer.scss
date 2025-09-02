@@ -1,0 +1,12 @@
+@use 'base/variables' as v;
+
+.footer{
+    background-color: v.$rosa;
+    padding: 3rem 0;
+    p{ 
+        margin: 0;
+        font-weight: 600;
+        color: v.$blanco;
+        text-align: center;
+    }
+}

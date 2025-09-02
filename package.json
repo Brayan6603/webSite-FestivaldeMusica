@@ -1,0 +1,25 @@
+{
+  "name": "materiales-festival-de-musica",
+  "version": "1.0.0",
+  "description": "Aprendiendo SASS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "sass": "sass --watch src/scss:dist/css",
+    "sassR": "gulp"
+  },
+  "keywords": [
+    "SASS",
+    "Gulp"
+  ],
+  "author": "BAD",
+  "license": "ISC",
+  "devDependencies": {
+    "glob": "^11.0.3",
+    "gulp": "^5.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-terser": "^2.1.0",
+    "sass": "^1.86.0",
+    "sharp": "^0.34.3"
+  }
+}

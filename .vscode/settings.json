@@ -1,0 +1,15 @@
+{
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "javascript": false,
+        "json": false,
+        "python": false,
+        "html": false,
+        "perl": false,
+        "css": false,
+        "haskell": true
+    }
+}
